@@ -9,7 +9,7 @@ Language: en-US
 Encoding: UTF-8
 License: GPL-2
 Depends: R (>= 4.6)
-Imports: methods, cli (== 3.6.6), sousChef.utils
+Imports: methods, cli, sousChef.utils
 Remotes:
   tingtingzhan/sousChef.utils
 Config/roxygen2/version: 8.1.2
