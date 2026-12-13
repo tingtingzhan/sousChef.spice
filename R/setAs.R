@@ -1,6 +1,4 @@
 
-
-
 setAs(from = 'character', to = 'spice', def = \(from) {
   
   ns <- asNamespace('sousChef.spice')

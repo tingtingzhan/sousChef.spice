@@ -1,7 +1,4 @@
 
-
-
-
 #' @rdname spice-class
 #' @param object see **Usage**
 #' @export

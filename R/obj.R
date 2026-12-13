@@ -1,6 +1,4 @@
 
-
-
 anise <- \() spice(alias = '\u8334\u82b9')
 
 basil <- \() spice(alias = '\u7f57\u52d2')
